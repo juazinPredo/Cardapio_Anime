@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="StyleSheet" type="text/css" href="../style.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" href="../icones/calice.jpg" sizes="16x16">
+    <title>Reserva | Cálice Dourado</title>
+</head>
+
+<header>
+    <nav id="NavReserva">
+        <h1 id="Titulo_Principal"> Cálice Dourado </h1>
+        <ul class="menu">
+            <li><a href="../index.html"> Cadarpio </a> </li>
+            <li><a href="..//Paginas/Bebidas.html"> Bebidas </a></li>
+            <li><a href="..//Paginas/Reserva.html"> Reservas </a></li>
+            <li><a href="..//Paginas/Dica.html"> Chef Ensina </a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+    <h2 id="Ancora"></h2>
+    <h2>Cadastro de Reserva</h2>
+    <br>
+    <br>
+    <!--Fildset-->
+    <fieldset>
+        <legend style="color: yellow;" align="center">Formulario</legend>
+        <label>
+            <!--Form-->
+            <form action="xxxx.sql" method="post">
+                <input type="reset" value="reset" />
+
+                <!--Informações Pessoais-->
+                <p>Nome: <br><input type="text" name="Nome" placeholder="Dono da Reseva" size="35" /></p>
+                <p>Area: <br><input type="text" name="Nome" placeholder="Interna / Externa" size="35" /></p>
+                <p>Telefone: <br><input type="tel" placeholder="(00) 0 0000-0000" maxlength="14" /></p>
+                <p>Email: <br><input type="Email" placeholder="cliente@gmail.com" /></p>
+                <p>Data da Reserva <br><input type="date" /></p>
+                <p>Horario da Reserva <br><input type="datetime" placeholder="12:00"/></p>
+                <p>Quantidade de Pessoas: <br><input type="number" placeholder="4" /></p>
+                <p>Aniversariante:<input type="radio" name="Anivesariante" value="sim" />Sim <input type="radio" name="Anivesariante" value="sim"/>Nao</p>
+                <p>Pacote de Reserva: <input type="radio" name="Anivesariante" value="sim" />Novato <input type="radio" name="Anivesariante" value="sim"/> Avent <input type="radio" name="Anivesariante" value="sim"/> Heroi</p>
+                <p>Observação:<br><textarea></textarea>
+                    <br>
+                    <br>
+                    <input type="checkbox" name="Aceito" value="Sim" /> Aceito os termos de uso
+                    <br>
+                    <br>
+                    <input type="submit" value="enviar" />
+                </p>
+            </form>    
+        </label>
+    </fieldset>
+
+    <a href="#Ancora">Ancora</h2>
+</body>
+
+</html>

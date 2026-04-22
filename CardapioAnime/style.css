@@ -1,0 +1,161 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    background-color: #4e270a;
+    border-width: 10px;
+    margin: 20px 30px 40px 60px;
+    border: solid 1px;
+}
+
+h1,
+h2,
+h3 {
+    color: yellow;
+    text-align: center;
+}
+
+
+p {
+    color: white;
+    text-align: left;
+    padding-left: 220px;
+}
+
+#NavCardapio {
+    position: relative;
+    background-image: url('./Imagens/navCardapio.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 75px;
+    z-index: 1;
+}
+
+
+#NavCardapio ::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1); 
+  z-index: -1;
+}
+#NavBebidas {
+    position: relative;
+    background-image: url('./Imagens/navBebidas.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 75px;
+    z-index: 1;
+}
+
+#NavBebidas ::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1); 
+  z-index: -1;
+}
+#NavReserva {
+    position: relative;
+    background-image: url('./Imagens/navReserva.jpg ');
+    background-size: cover;
+    padding: 75px;
+    z-index: 1;
+}
+
+#NavReserva ::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1); 
+  z-index: -1;
+}
+#NavChef {
+    position: relative;
+    background-image: url('./Imagens/Senshi.jpg');
+    background-size: cover;
+    padding: 75px;
+    z-index: 1;
+}
+
+#NavChef ::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1); 
+  z-index: -1;
+}
+
+#Video{
+    display: block;
+    margin: 0 auto;
+    border: black solid ;
+    border-radius: 15px;
+}
+
+#DicaAudio{
+    display: block;
+    margin: 0 auto;
+}
+#Dicagif{
+    display: block;
+    margin: 0 auto;
+}
+
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu ul {
+    padding: auto;
+}
+
+.menu li a {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    padding: 10px 10px;
+}
+
+.menu li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#menu {
+    display: flex;
+    padding: auto;
+    justify-content: center;
+}
+
+#menu ul {
+    color: white;
+    padding-left: 20px;
+}
+
+#Reserva {
+    color: white;
+    padding-left: 220px;
+}
+
+
+.tabela-bebidas {
+    margin: 10px auto;
+    border-collapse: collapse;
+    width: 70%;
+    background-color: #5a2e0f;
+    color: white;
+}
+
+.tabela-bebidas th {
+    background-color: #3b1f07;
+    color: yellow;
+    padding: 10px;
+}
+
+.tabela-bebidas td {
+    padding: 10px;
+}
